@@ -1,0 +1,53 @@
+{
+  "name": "@vihangayt_npm/nation-ai.js",
+  "version": "1.0.0",
+  "description": "Unofficial Nation AI chat client: ask questions, keep a conversation and continue it later. No API key, login or browser.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "nationai": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/test.js",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "nation-ai",
+    "ai",
+    "chat",
+    "chatbot",
+    "ai-chat",
+    "scraper",
+    "whatsapp-bot",
+    "vihangayt"
+  ],
+  "author": "VihangaYT <https://vihangayt.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/nation-ai-js.git"
+  },
+  "homepage": "https://github.com/vihangafr/nation-ai-js#readme",
+  "bugs": {
+    "url": "https://github.com/vihangafr/nation-ai-js/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "undici": "^6.29.2"
+  },
+  "devDependencies": {
+    "ws": "^8.23.4"
+  }
+}
